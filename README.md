@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Mostafa Mohamed
 
 💻 Flutter Developer  
-📍 New Cairo, Egypt | 📩 [mostafarasek5@gmail.com](mailto:mostafarasek5@gmail.com)  
+📍 New Cairo, Egypt | 📩 [mostafarasekh5@gmail.com](mailto:mostafarasek5@gmail.com)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/mostafa-mohamed911)  
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black)](https://github.com/mostafa9011)
 
