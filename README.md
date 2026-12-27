@@ -70,6 +70,6 @@ A unique and entertaining guessing game developed for a Google Competition using
 
 ## 📫 Get in Touch
 
-- 📩 Email: [mostafarasek5@gmail.com](mailto:mostafarasek5@gmail.com)  
+- 📩 Email: [mostafarasekh5@gmail.com](mailto:mostafarasekh5@gmail.com)  
 - 🌐 LinkedIn: [Connect](https://www.linkedin.com/in/mostafa-mohamed911)  
 - 🛠 GitHub: [Check my work](https://github.com/mostafa9011)
